@@ -1,4 +1,4 @@
-# Secure File Sharing System
+# Secure File sharing System
 
 ## Project Overview
 
